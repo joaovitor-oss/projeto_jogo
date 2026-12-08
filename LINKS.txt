@@ -1,0 +1,9 @@
+Artigos e tutoriais consultados 
+=======================================================
+
+- Three.js — documentação: https://threejs.org/docs/
+- Rapier (2D, JavaScript) — documentação: https://rapier.rs/docs/user_guides/javascript/getting_started_js
+- Vite — documentação: https://vite.dev/guide/
+- Fichas práticas da UC Desenvolvimento de Jogos Web e Móveis (jogo2d)
+
+

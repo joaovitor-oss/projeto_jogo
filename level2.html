@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nível 2 — A Cripta</title>
+  </head>
+  <body>
+   
+    <div id="hud">
+      <div id="hud-left">
+        <div id="lives">
+          <img src="assets/Sprites/Objects/hud_heart.png" />
+          <img src="assets/Sprites/Objects/hud_heart.png" />
+          <img src="assets/Sprites/Objects/hud_heart.png" />
+        </div>
+        <div id="weight-bar" title="Peso">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="hud-line">Entregues: <span id="delivered">0/0</span></div>
+      </div>
+      <div id="hud-right">
+        <div id="level-name">Nível 2 — A Cripta</div>
+        <div id="timer">00:00</div>
+        <div class="hud-keys">Esc pausa · R reiniciar</div>
+      </div>
+      <div id="message"></div>
+      <div id="pauseMenu" hidden>
+        <h1>Pausa</h1>
+        <button id="btnResume">Continuar</button>
+        <button id="btnRestart">Reiniciar nível</button>
+        <button id="btnMenu">Menu principal</button>
+      </div>
+    </div>
+    <script type="module" src="/src/Scenes/level2.js"></script>
+  </body>
+</html>

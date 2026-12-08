@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jack: Carga Pesada</title>
+  </head>
+  <body>
+    <div id="gui">
+      <h1 class="titulo">Jack: Carga Pesada</h1>
+      <p class="subtitulo">Leva as caveiras de volta ao esqueleto... mas cuidado, elas pesam!</p>
+
+      <div id="menu-botoes">
+        <button id="btn-play">Jogar</button>
+        <button id="btn-howto">Como jogar</button>
+        <button id="btn-credits">Créditos</button>
+        <button id="btn-quit">Sair</button>
+      </div>
+
+      <section id="painel-howto" class="painel" hidden>
+        <h2>Como jogar</h2>
+        <ul>
+          <li><b>← →</b> ou <b>A D</b>: mover · <b>Espaço</b>, <b>W</b> ou <b>↑</b>: saltar</li>
+          <li><b>Esc</b>: pausa · <b>R</b>: reiniciar o nível</li>
+          <li>Apanha as <b>caveiras</b> e entrega-as no <b>esqueleto</b>.</li>
+          <li>Cada caveira às costas <b>pesa</b>: andas mais devagar e saltas menos alto.</li>
+          <li>Se fores atingido, perdes uma vida e as caveiras que levavas voltam ao sítio.</li>
+          <li>Entrega todas as caveiras para abrir a <b>porta da cripta</b>.</li>
+          <li>No nível 2, as plataformas rachadas partem-se com 3 ou mais caveiras!</li>
+        </ul>
+        <button class="btn-voltar">Voltar</button>
+      </section>
+
+      <section id="painel-credits" class="painel" hidden>
+        <h2>Créditos</h2>
+        <p><b>Aluno:</b> João Vitor (53396) </p>
+        <p><b>Ano curricular:</b> 3º </p>
+        <p><b>Curso:</b> Licenciatura em Informática Web</p>
+        <p><b>Professor:</b> Nuno Carapito</p>
+        <p><b>Disciplina:</b> Desenvolvimento de Jogos Web e Móveis</p>
+        <p><b>Universidade da Beira Interior</b></p>
+        <h3>Assets (CC0 — domínio público)</h3>
+        <p>
+          Personagens e cenário: <a href="https://www.gameart2d.com/freebies.html" target="_blank">GameArt2D</a> ·
+          Porta e corações: <a href="https://opengameart.org/content/new-platformer-pack" target="_blank">Kenney</a>
+        </p>
+        <button class="btn-voltar">Voltar</button>
+      </section>
+    </div>
+    <script type="module" src="/src/Scenes/menu.js"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+body.ecra-final {
+  height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-family: sans-serif;
+  color: #e8e2f0;
+  background: #1d1a2e url('/assets/Sprites/Objects/BG.png') center / cover no-repeat;
+}
+
+main {
+  background: rgba(20, 16, 32, 0.85);
+  padding: 2rem 3rem;
+  border-radius: 12px;
+}
+
+.derrota h1 {
+  color: #db5a67;
+}
+
+.vitoria h1 {
+  color: #f2a541;
+}
+
+button {
+  margin: 0.5rem;
+  padding: 0.6rem 1.4rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
